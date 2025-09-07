@@ -12,7 +12,7 @@ export default function RegisterPage() {
   const [isLoading, setIsLoading] = useState(false);
   const router = useRouter();
 
-  const API_PORT = process.env.API_PORT;
+  const API_PORT = process.env.NEXT_PUBLIC_API_PORT;
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);
